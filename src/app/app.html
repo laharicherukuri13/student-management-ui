@@ -1,0 +1,13 @@
+<app-dashboard></app-dashboard>
+
+<app-student-form
+  #studentForm
+  (studentAdded)="studentList.loadStudents()">
+</app-student-form>
+
+<hr>
+
+<app-student-list
+  #studentList
+  (editStudent)="studentForm.loadStudentForEdit($event)">
+</app-student-list>
